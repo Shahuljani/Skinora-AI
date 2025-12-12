@@ -1,0 +1,7 @@
+{
+  "name": "DermoScan AI",
+  "description": "Advanced skin disease prediction and analysis tool using AI computer vision.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
